@@ -3,8 +3,8 @@ import { useToolStore } from '../stores';
 import type { ToolType } from '../../shared/types';
 
 const PRESET_COLORS = [
-  '#2c2c2c', '#f5f5f5', '#f4a0a0', '#f4c89a', '#f4e8a0',
-  '#a0dab0', '#a0c8f4', '#b8a0f4', '#f4a0d0', '#c8b4a0',
+  '#000000', '#ffffff', '#ef4444', '#f97316', '#eab308',
+  '#22c55e', '#3b82f6', '#8b5cf6', '#ec4899', '#78716c',
 ];
 
 const BRUSH_SIZES = [2, 4, 8, 14, 24];
